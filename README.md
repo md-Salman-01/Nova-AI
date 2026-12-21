@@ -48,7 +48,7 @@ The platform aims to:
 
 ## 📸 Project Preview
 
-![Nova AI Preview](./screenshots/image.png)
+![Nova AI](./screenshots/image.png)
 
 ## 🏗️ Project Architecture
 
@@ -58,8 +58,7 @@ React.js provides the interactive user interface and manages the application com
 **AI Integration:** --
 OpenAI API processes user messages and generates intelligent AI responses.
 
-**Streaming Responses:** --  
-Vercel AI SDK enables real-time streaming of AI-generated responses.
+**Streaming Responses:** -- Vercel AI SDK enables real-time streaming of AI-generated responses.
 
 **Chat Management:**  --
 The useChat hook manages chat messages, user input, and AI response handling.
