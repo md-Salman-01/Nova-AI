@@ -48,7 +48,7 @@ The platform aims to:
 
 ## 📸 Project Preview
 
-![Nova AI](./screenshots/image.png)
+!(./screenshots/image.png)
 
 ## 🏗️ Project Architecture
 
